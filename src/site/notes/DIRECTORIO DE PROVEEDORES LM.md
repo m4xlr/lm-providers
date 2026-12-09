@@ -9,7 +9,7 @@ se ira actualizando a medida que contenga mayor informacion y orden para su corr
 ## Materiales
 ### Acrilicos y plasticos
 - [[Empresas/Plexiacril\|Plexiacril]]
-- [[Megacril\|Megacril]]
+- [[Empresas/Megacril\|Megacril]]
 ### Accesorios Marroquineria
 
 
