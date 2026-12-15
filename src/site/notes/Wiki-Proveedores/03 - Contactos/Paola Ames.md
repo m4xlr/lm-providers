@@ -14,5 +14,5 @@
 
 ## 💬 Historial / Notas Rápidas
 * Atiende rápido por WhatsApp en horario de oficina.
-* Solo se encarga de ventas en [[Plexiacril - tienda\|Plexiacril - tienda]], no evalua proyectos.
+* Solo se encarga de ventas en [[Wiki-Proveedores/02 - Locales/Plexiacril - tienda\|Plexiacril - tienda]], no evalua proyectos.
 * hermana de [[Juan Ames\|Juan Ames]] 

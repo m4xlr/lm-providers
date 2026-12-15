@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki-proveedores/inicio/","tags":["gardenEntry"],"noteIcon":"","updated":"2026-12-14T17:53:33.862-05:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/wiki-proveedores/inicio/","tags":["gardenEntry"],"noteIcon":"","updated":"2026-12-15T09:38:59.635-05:00","dg-note-properties":{}}
 ---
 
 # 🏢 Wiki Interna de Proveedores
@@ -20,4 +20,3 @@ Bienvenido al directorio centralizado de proveedores, contactos y partners LM.
 ## 🧭 Guía rápida de estados
 * `#estado/homologado` — Proveedores aprobados y listos para compra.
 * `#estado/en-evaluacion` — En proceso de cotización o prueba.
-* 

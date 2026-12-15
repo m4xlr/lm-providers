@@ -21,7 +21,7 @@
 	* [[Wiki-Proveedores/06 - Servicios/Corte laser\|Corte laser]]
 	* [[Letras Corporeas\|Letras Corporeas]]
 ## 🏪 Locales y Sedes
-* **Tienda Principal:** [[Plexiacril - tienda\|Plexiacril - tienda]] (`#local/tienda`) — [[La Victoria\|La Victoria]]
+* **Tienda Principal:** [[Wiki-Proveedores/02 - Locales/Plexiacril - tienda\|Plexiacril - tienda]] (`#local/tienda`) — [[La Victoria\|La Victoria]]
 * **Almacen / Taller:** [[Plexiacril - taller\|Plexiacril - taller]] (`#local/taller`) — [[La Victoria\|La Victoria]]
 
 ## 👤 Contactos Clave
