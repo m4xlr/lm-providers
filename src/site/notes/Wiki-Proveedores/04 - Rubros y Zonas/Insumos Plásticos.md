@@ -12,7 +12,7 @@
 ## ⭐ Proveedores Principales / Homologados
 *(Opcional: destaca aquí tus 2 o 3 opciones favoritas; el resto aparecerá automáticamente en los Backlinks al final de la página)*
 * **Opción 1 (Volumen / Crédito):** [[Wiki-Proveedores/01 - Empresas/Plexiacril\|Plexiacril]]
-* **Opción 2 (Urgencias / Stock inmediato):** [[Megacril\|Megacril]]
+* **Opción 2 (Urgencias / Stock inmediato):** [[Wiki-Proveedores/01 - Empresas/Megacril\|Megacril]]
 
 ### ✅ Materiales y servicios relacionados
 

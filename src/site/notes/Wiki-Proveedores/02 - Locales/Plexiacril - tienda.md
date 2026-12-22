@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki-proveedores/02-locales/plexiacril-tienda/","tags":["local","local/tienda"],"noteIcon":"","updated":"2026-12-14T19:12:16.789-05:00","dg-note-properties":{"tags":["local","local/tienda"],"empresa":"[[Wiki-Proveedores/01 - Empresas/Plexiacril]]","distrito":"[[La Victoria]]","maps":""}}
+{"dg-publish":true,"permalink":"/wiki-proveedores/02-locales/plexiacril-tienda/","tags":["local","local/tienda"],"noteIcon":"","updated":"2026-12-14T19:12:16.789-05:00","dg-note-properties":{"tags":["local","local/tienda"],"empresa":"[[Wiki-Proveedores/01 - Empresas/Plexiacril]]","distrito":"[[Wiki-Proveedores/04 - Rubros y Zonas/La Victoria]]","maps":""}}
 ---
 
 # Plexiacril - tienda
@@ -7,7 +7,7 @@
 ## 📍 Ubicación y Acceso
 * **Empresa Matriz:** [[Wiki-Proveedores/01 - Empresas/Plexiacril\|Plexiacril]]
 * **Tipo de Sede:** Tienda / Punto de Venta (`#local/tienda`)
-* **Distrito / Zona:** [[La Victoria\|La Victoria]]
+* **Distrito / Zona:** [[Wiki-Proveedores/04 - Rubros y Zonas/La Victoria\|La Victoria]]
 * **Dirección Exacta:** PR. ANDAHUAYLAS 1580 - La victoria
 * **Google Maps:** [🗺️ Abrir en Google Maps](https://maps.app.goo.gl/1sCdo6NfL8b5WY2e8)
 * **Horario de Atención:** Lunes a Viernes 9:00 am – 6:00 pm | Sábados 9:00 am – 1:00 pm
