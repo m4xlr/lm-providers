@@ -21,4 +21,4 @@
 
 ## 🗺️ Zonas Colindantes (Para armar ruta combinada)
 * [[Cercado de Lima\|Cercado de Lima]]
-* [[Paruro\|Paruro]]
+* [[Wiki-Proveedores/04 - Rubros y Zonas/Paruro\|Paruro]]

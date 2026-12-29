@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki-proveedores/06-servicios/aplicacion-de-vinil/","tags":["servicio"],"noteIcon":"","updated":"2026-12-22T11:23:26.764-05:00","dg-note-properties":{"tags":["servicio"],"categoria":"[[Wiki-Proveedores/04 - Rubros y Zonas/Insumos Plásticos]]"}}
+{"dg-publish":true,"permalink":"/wiki-proveedores/06-servicios/aplicacion-de-vinil/","tags":["servicio"],"noteIcon":"","updated":"2026-12-22T12:45:26.914-05:00","dg-note-properties":{"tags":["servicio"],"categoria":"[[Wiki-Proveedores/04 - Rubros y Zonas/Insumos Plásticos]]"}}
 ---
 
 
